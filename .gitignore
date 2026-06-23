@@ -1,0 +1,23 @@
+# Environment
+venv/
+.env
+
+# Cache
+cache/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Database
+db/*.db
+
+# Temp files
+*_preprocessed.jpg
+*.tmp
+
+# Test images 
+test_img/
+
+# Data
+data/

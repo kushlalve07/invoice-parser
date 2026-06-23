@@ -1,0 +1,20 @@
+{
+  "vendor_name": "TAN WOON YANN | BOOK TA _K (TAMAN DAYA) SDN BHD",
+  "invoice_number": null,
+  "date": "25/12/2018",
+  "cashier": "MANIS",
+  "line_items": [
+    {
+      "description": "KF MODELING (LAY KID)",
+      "quantity": 1,
+      "unit_price": 9.0,
+      "total": 9.0
+    }
+  ],
+  "subtotal": 9.0,
+  "rounding_adjustment": 0.0,
+  "grand_total": 9.0,
+  "cash_given": 9.0,
+  "change": 0.0,
+  "currency": "MYR"
+}

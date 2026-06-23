@@ -1,0 +1,475 @@
+[
+  {
+    "text": "tan woon yann",
+    "confidence": 1.0,
+    "bbox": [
+      68,
+      22,
+      328,
+      71
+    ],
+    "section": "header"
+  },
+  {
+    "text": "Book TA _k (TAMAN DAYA) SDN BHD",
+    "confidence": 0.48,
+    "bbox": [
+      68,
+      90,
+      422,
+      116
+    ],
+    "section": "header"
+  },
+  {
+    "text": "789117-W",
+    "confidence": 0.26,
+    "bbox": [
+      205,
+      119,
+      287,
+      139
+    ],
+    "section": "header"
+  },
+  {
+    "text": "NO5 55,57 & $ JALAN SAGU In",
+    "confidence": 0.22,
+    "bbox": [
+      109,
+      143,
+      381,
+      163
+    ],
+    "section": "header"
+  },
+  {
+    "text": "TAMAN DAYA;",
+    "confidence": 0.79,
+    "bbox": [
+      188,
+      164,
+      302,
+      188
+    ],
+    "section": "header"
+  },
+  {
+    "text": "81100 JOlOR BAHRU;",
+    "confidence": 0.3,
+    "bbox": [
+      160,
+      188,
+      336,
+      212
+    ],
+    "section": "header"
+  },
+  {
+    "text": "JOHOR",
+    "confidence": 1.0,
+    "bbox": [
+      212,
+      212,
+      276,
+      236
+    ],
+    "section": "header"
+  },
+  {
+    "text": "Doctmerit Ijo",
+    "confidence": 0.33,
+    "bbox": [
+      50,
+      341,
+      157,
+      362
+    ],
+    "section": "table"
+  },
+  {
+    "text": "TDO[16/10",
+    "confidence": 0.34,
+    "bbox": [
+      180,
+      338,
+      280,
+      358
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Dale",
+    "confidence": 0.95,
+    "bbox": [
+      51,
+      373,
+      87,
+      391
+    ],
+    "section": "table"
+  },
+  {
+    "text": "25/12/2018 8 13,39 PM",
+    "confidence": 0.61,
+    "bbox": [
+      160,
+      368,
+      346,
+      392
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Casher",
+    "confidence": 0.97,
+    "bbox": [
+      46,
+      394,
+      112,
+      418
+    ],
+    "section": "table"
+  },
+  {
+    "text": "MANIS",
+    "confidence": 0.97,
+    "bbox": [
+      160,
+      392,
+      220,
+      416
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Menier",
+    "confidence": 0.8,
+    "bbox": [
+      47,
+      421,
+      115,
+      441
+    ],
+    "section": "table"
+  },
+  {
+    "text": "CASH BILL",
+    "confidence": 0.78,
+    "bbox": [
+      188,
+      456,
+      300,
+      480
+    ],
+    "section": "table"
+  },
+  {
+    "text": "CODE/OESC",
+    "confidence": 0.24,
+    "bbox": [
+      27,
+      505,
+      125,
+      525
+    ],
+    "section": "table"
+  },
+  {
+    "text": "PKICE",
+    "confidence": 0.49,
+    "bbox": [
+      197,
+      503,
+      249,
+      523
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Dsc",
+    "confidence": 0.64,
+    "bbox": [
+      275,
+      507,
+      309,
+      523
+    ],
+    "section": "table"
+  },
+  {
+    "text": "AMc)UM",
+    "confidence": 0.06,
+    "bbox": [
+      375,
+      507,
+      445,
+      523
+    ],
+    "section": "table"
+  },
+  {
+    "text": "QY",
+    "confidence": 0.79,
+    "bbox": [
+      66,
+      528,
+      106,
+      552
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Rt",
+    "confidence": 0.84,
+    "bbox": [
+      221,
+      527,
+      249,
+      547
+    ],
+    "section": "table"
+  },
+  {
+    "text": "FM",
+    "confidence": 0.71,
+    "bbox": [
+      417,
+      529,
+      447,
+      547
+    ],
+    "section": "table"
+  },
+  {
+    "text": "95569 .90+#UI6",
+    "confidence": 0.23,
+    "bbox": [
+      27,
+      567,
+      139,
+      587
+    ],
+    "section": "table"
+  },
+  {
+    "text": "KF Modeliimg(LAY KIDDr FISt",
+    "confidence": 0.15,
+    "bbox": [
+      158,
+      564,
+      400,
+      588
+    ],
+    "section": "table"
+  },
+  {
+    "text": "PC",
+    "confidence": 0.98,
+    "bbox": [
+      87,
+      595,
+      113,
+      615
+    ],
+    "section": "table"
+  },
+  {
+    "text": "9N0 )",
+    "confidence": 0.31,
+    "bbox": [
+      203,
+      593,
+      249,
+      613
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Q0",
+    "confidence": 0.21,
+    "bbox": [
+      287,
+      595,
+      311,
+      613
+    ],
+    "section": "table"
+  },
+  {
+    "text": "9,O",
+    "confidence": 0.22,
+    "bbox": [
+      409,
+      597,
+      447,
+      613
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Total",
+    "confidence": 0.92,
+    "bbox": [
+      243,
+      639,
+      285,
+      659
+    ],
+    "section": "table"
+  },
+  {
+    "text": "UO",
+    "confidence": 0.24,
+    "bbox": [
+      423,
+      639,
+      447,
+      655
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Rour 'ing Acljustment",
+    "confidence": 0.53,
+    "bbox": [
+      118,
+      668,
+      288,
+      692
+    ],
+    "section": "table"
+  },
+  {
+    "text": "0,90",
+    "confidence": 0.36,
+    "bbox": [
+      407,
+      667,
+      447,
+      687
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Round d Total (RM):",
+    "confidence": 0.54,
+    "bbox": [
+      84,
+      700,
+      296,
+      726
+    ],
+    "section": "table"
+  },
+  {
+    "text": "9.00",
+    "confidence": 0.88,
+    "bbox": [
+      397,
+      701,
+      447,
+      721
+    ],
+    "section": "table"
+  },
+  {
+    "text": "Cash",
+    "confidence": 0.53,
+    "bbox": [
+      200,
+      742,
+      246,
+      766
+    ],
+    "section": "table"
+  },
+  {
+    "text": "KUO",
+    "confidence": 0.18,
+    "bbox": [
+      399,
+      749,
+      445,
+      767
+    ],
+    "section": "table"
+  },
+  {
+    "text": "CHANGE",
+    "confidence": 0.99,
+    "bbox": [
+      200,
+      766,
+      274,
+      790
+    ],
+    "section": "totals"
+  },
+  {
+    "text": "0o",
+    "confidence": 0.51,
+    "bbox": [
+      423,
+      769,
+      445,
+      789
+    ],
+    "section": "totals"
+  },
+  {
+    "text": "9.00",
+    "confidence": 0.49,
+    "bbox": [
+      332,
+      778,
+      406,
+      828
+    ],
+    "section": "totals"
+  },
+  {
+    "text": "GOODS EOLD' AKc NOI RE TURNABT('",
+    "confidence": 0.2,
+    "bbox": [
+      95,
+      841,
+      401,
+      861
+    ],
+    "section": "totals"
+  },
+  {
+    "text": "FXC HANGEABLE",
+    "confidence": 0.75,
+    "bbox": [
+      189,
+      861,
+      313,
+      881
+    ],
+    "section": "totals"
+  },
+  {
+    "text": "THNK YQU",
+    "confidence": 0.27,
+    "bbox": [
+      201,
+      941,
+      295,
+      959
+    ],
+    "section": "totals"
+  },
+  {
+    "text": "PLEASE Cor AGAIN",
+    "confidence": 0.24,
+    "bbox": [
+      161,
+      959,
+      323,
+      979
+    ],
+    "section": "totals"
+  }
+]
