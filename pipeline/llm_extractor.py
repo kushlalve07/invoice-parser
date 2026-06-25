@@ -43,7 +43,7 @@ def extract_via_vision_llm(image_path: str) -> dict:
     """
 
     response = client.chat.completions.create(
-        model="llama-3.2-11b-vision-preview",  # Groq's vision model
+        model="meta-llama/llama-4-scout-17b-16e-instruct",  # Groq's vision model
         messages=[{
             "role": "user",
             "content": [
