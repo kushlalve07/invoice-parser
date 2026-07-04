@@ -1,4 +1,4 @@
-# Agentic Invoice Parser
+# InvoiceIQ : An Agentic Invoice Parser
 
 An agentic document extraction pipeline that autonomously decides 
 the best strategy to extract structured data from invoice images.
